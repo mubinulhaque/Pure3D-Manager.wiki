@@ -1,0 +1,1 @@
+Welcome to the Pure3D Manager wiki! Here, I detail my process of opening Pure3D assets in Godot. This project was made to assess the rendering capabilities of Godot as a whole, as well as how likely a remake of _The Simpsons: Hit and Run_ is in this engine. For those who want a TL:DR, most things were easier than I thought they would be, while other things were harder.
